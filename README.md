@@ -30,7 +30,7 @@ This application is built for the Debian 13 environment as a testing ground for 
 ### Running the App
 ```bash
 # Clone the repository
-git clone https://github.com/kaveen-lakmuthu/halo-calc
+git clone https://github.com/kaveen-lakmuthu/halo-calc.git
 
 # Enter directory
 cd halo-calc
