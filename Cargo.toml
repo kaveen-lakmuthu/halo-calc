@@ -1,0 +1,11 @@
+[package]
+name = "halo-calc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# The GUI Framework
+iced = "0.13" 
+
+# The Math Engine (Logic)
+fend-core = "1.5"
